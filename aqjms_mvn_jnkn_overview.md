@@ -1,30 +1,31 @@
 This module is a maven web app which provide ui for message submission.
 Product firms can enqueue their products for sales.
-
-* TABLES 	 
+<br>
+* TABLES <br> 	 
 Firm : Automobile <br>
-1. POID(Product Origin Id)
-2. PNAME(Product Name)
-3. MFDATE(Manufacture Date)
-4. MFCOST(Manufacture Cost)
+1. POID(Product Origin Id) <br>
+2. PNAME(Product Name) <br>
+3. MFDATE(Manufacture Date) <br>
+4. MFCOST(Manufacture Cost) <br>
 
-Market : Sales
-1. PUID(Product Unique Id)
-2. PTYPE(PRODUCT TYPE)
-3. POID
-4. SID (Sales Id)
-5. CNAME(Customer Name)
-6. SDATE(Selling Date)
-7. Availability
+Market : Sales <br>
+1. PUID(Product Unique Id) <br>
+2. PTYPE(PRODUCT TYPE) <br>
+3. POID <br>
+4. SID (Sales Id) <br>
+5. CNAME(Customer Name) <br>
+6. SDATE(Selling Date) <br>
+7. Availability <br>
 
-Service : RTO
-1. VRID(Vehicle Reg. Id)
-2. VNO(Vehicle No.)
-3. RTYPE(Registration Type)
-4. REGDATE(Registration Date)
+Service : RTO <br>
+1. VRID(Vehicle Reg. Id) <br>
+2. VNO(Vehicle No.) <br>
+3. RTYPE(Registration Type) <br>
+4. REGDATE(Registration Date) <br>
 
-* UI
-Views : 
-1. Product release view
-2. Sales view
-3. Customer view 
+* UI <br>
+Views : <br>
+1. Product release view <br>
+2. Sales view <br>
+3. Customer view <br>
+<hr>
