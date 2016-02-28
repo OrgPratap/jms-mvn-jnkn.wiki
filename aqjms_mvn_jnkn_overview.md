@@ -3,7 +3,7 @@ Product firms can enqueue their products for sales.
 <br>
 * TABLES <br>
 
-<hr color="GREEN">
+<hr>
 
 Firm : Automobile <br>
 1. POID(Product Origin Id) <br>
