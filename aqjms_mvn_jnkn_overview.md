@@ -2,7 +2,9 @@ This module is a maven web app which provide ui for message submission.
 Product firms can enqueue their products for sales.
 <br>
 * TABLES <br>
-<hr>
+
+<hr color="GREEN">
+
 Firm : Automobile <br>
 1. POID(Product Origin Id) <br>
 2. PNAME(Product Name) <br>
